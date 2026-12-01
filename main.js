@@ -1,4 +1,5 @@
-import map_creator from "./scripts/map_creator.js";
+import manager from "./scripts/manager.js";
+// import map_creator from "./scripts/map_creator.js";
 
 
 
@@ -17,12 +18,14 @@ const FIXED_STEP = 1 / 60;
 
 
 function init() {
-  map_creator.init();
+  manager.init();
+  // map_creator.init("../maps/tutorial.json");
   resize();
 }
 
 function update(dt) {
-  map_creator.update(dt);
+  manager.update(dt);
+  // map_creator.update(dt);
 }
 
 function draw() {
@@ -31,7 +34,8 @@ function draw() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
   ctx.restore();
 
-  map_creator.draw(ctx);
+  manager.draw(ctx);
+  // map_creator.draw(ctx);
 }
 
 function loop(timestamp) {

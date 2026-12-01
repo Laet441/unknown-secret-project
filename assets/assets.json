@@ -1,0 +1,19 @@
+{
+  "images": [
+    "tut_outside.png"
+  ],
+  "audio": {
+    "music": [
+      
+    ],
+    "sounds": [
+
+    ]
+  },
+  "fonts": [
+    
+  ],
+  "scripts": [
+    "map_creator.js"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "tutorial",
+  "version": "1.0.0",
+  "release_date": "12/01/2026",
+  "release_time": "19:00:00",
+  "objects": [
+    {
+      "name": "rect",
+      "type": "rectangle",
+      "depth": 1,
+      "position": {
+        "x": 150,
+        "y": 170
+      },
+      "size": {
+        "x": 32,
+        "y": 56
+      },
+      "rotation": 54
+    },
+    {
+      "name": "img",
+      "type": "image",
+      "imageName": "tut_outside.png",
+      "depth": 0,
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "size": {
+        "x": "x",
+        "y": "y"
+      },
+      "rotation": 54
+    }
+  ]
+}
