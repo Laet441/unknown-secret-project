@@ -13,6 +13,9 @@
   "fonts": [
     
   ],
+  "maps": [
+    "tutorial.json"
+  ],
   "scripts": [
     "map_creator.js"
   ]

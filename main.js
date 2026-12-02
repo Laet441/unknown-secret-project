@@ -19,7 +19,7 @@ const FIXED_STEP = 1 / 60;
 
 function init() {
   manager.init();
-  // map_creator.init("../maps/tutorial.json");
+  // map_creator.init("../tutorial.json");
   resize();
 }
 

@@ -1,6 +1,6 @@
 const manager = {
-  assets: {
-    path: "../assets/assets.json",
+  files: {
+    path: "../files.json",
     images: {},
     audio: {
       music: {},
@@ -13,7 +13,7 @@ const manager = {
   
 
   async init() {
-    const assetsPath = this.assets.path;
+    const assetsPath = this.files.path;
     const assetsData = {};
 
     try {
