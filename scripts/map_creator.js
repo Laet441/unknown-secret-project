@@ -24,11 +24,9 @@ const map_creator = {
 
     this.createMap();
   },
-
   update(dt) {
 
   },
-
   draw(ctx) {
     const data = this.map.data;
 
